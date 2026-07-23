@@ -1,6 +1,6 @@
-# Ideabraid
+# ideaBraid
 
-**Weave your ideas.** Ideabraid is a privacy-first desktop app that unites mind maps, outlines, a board, a Gantt chart, and a dashboard in one local file.
+**Weave your ideas.** ideaBraid is a privacy-first desktop app that unites mind maps, outlines, a board, a Gantt chart, and a dashboard in one local file.
 
 - **Local-first:** your maps stay on your device as `.mind` files — no account, no forced cloud, no telemetry
 - Seven layout modes, multi-page maps, cross-map links via `[[wikilinks]]`, and a time machine
@@ -18,7 +18,7 @@ App updates arrive automatically, verified against the signed manifest in this r
 
 ## Privacy
 
-Ideabraid collects no usage data. The only network traffic is the anonymous startup update check and the AI calls you initiate. Full details live in the app under **Help → Privacy**, and online at [ideabraid.com/privacy](https://ideabraid.com/privacy).
+ideaBraid collects no usage data. The only network traffic is the anonymous startup update check and the AI calls you initiate. Full details live in the app under **Help → Privacy**, and online at [ideabraid.com/privacy](https://ideabraid.com/privacy).
 
 ## Links
 
@@ -27,4 +27,4 @@ Ideabraid collects no usage data. The only network traffic is the anonymous star
 
 ---
 
-© 2026 Ideabraid. All rights reserved.
+© 2026 ideaBraid. All rights reserved.
