@@ -1,23 +1,30 @@
-# ideaBraid
+# Ideabraid
 
-**Fikirlerini ör.** ideaBraid; zihin haritası, anahat, pano, Gantt ve özet görünümlerini tek yerel dosyada birleştiren, gizlilik-öncelikli bir macOS uygulamasıdır.
+**Weave your ideas.** Ideabraid is a privacy-first desktop app that unites mind maps, outlines, a board, a Gantt chart, and a dashboard in one local file.
 
-- Yerel-önce: haritaların `.mind` dosyaları olarak cihazında kalır — hesap yok, zorunlu bulut yok, telemetri yok
-- 7 yerleşim modu, çok sayfalı haritalar, `[[bağ]]`larla haritalar arası ağ, zaman makinesi
-- AI istersen: kendi anahtarınla, seçtiğin sağlayıcıyla (yerel Ollama dahil)
+- **Local-first:** your maps stay on your device as `.mind` files — no account, no forced cloud, no telemetry
+- Seven layout modes, multi-page maps, cross-map links via `[[wikilinks]]`, and a time machine
+- Optional AI: bring your own key or run a local model (Ollama) — your choice of provider
 
-## İndir / Download
+## Download
 
-En son imzalı ve notarize edilmiş macOS (Apple Silicon) DMG'si: **[Releases](https://github.com/volkanglm/ideabraid-releases/releases/latest)**
+Get the latest signed build for **macOS, Windows, and Linux**: **[Releases](https://github.com/volkanglm/ideabraid-releases/releases/latest)**
 
-Uygulama güncellemeleri bu depodaki imzalı manifest üzerinden otomatik gelir.
+- **macOS** — signed and notarized `.dmg` (Apple Silicon)
+- **Windows** — `.exe` installer (x64)
+- **Linux** — `.AppImage` and `.deb` (x64)
 
-## Gizlilik / Privacy
+App updates arrive automatically, verified against the signed manifest in this repository.
 
-Uygulama hiçbir kullanım verisi toplamaz. Tek ağ trafiği: açılıştaki kimliksiz güncelleme denetimi ve senin başlattığın AI çağrıları. Ayrıntı: uygulama içi Yardım → Gizlilik.
+## Privacy
 
-ideaBraid collects no usage data. The only network traffic is the anonymous startup update check and AI calls you initiate. Details: in-app Help → Privacy.
+Ideabraid collects no usage data. The only network traffic is the anonymous startup update check and the AI calls you initiate. Full details live in the app under **Help → Privacy**, and online at [ideabraid.com/privacy](https://ideabraid.com/privacy).
+
+## Links
+
+- Website: [ideabraid.com](https://ideabraid.com)
+- Support: support@ideabraid.com
 
 ---
 
-© 2026 ismail volkan gulum. Tüm hakları saklıdır / All rights reserved.
+© 2026 Ideabraid. All rights reserved.
